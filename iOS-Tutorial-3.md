@@ -6,7 +6,13 @@ Welcome to the RIBs tutorials, which have been designed to give you a hands-on w
 
 For tutorial 3, we'll use the source code [here](https://github.com/uber/RIBs/tree/master/ios/tutorials/tutorial3) as a starting point. Follow the [README](https://github.com/uber/RIBs/tree/master/ios/tutorials/tutorial3/README.md) to install and open the project before reading any further.
 
-In this tutorial, we will not create new RIBs but will modify the RIBs we already have in the project.
+In the previous tutorial we have built a simple TicTacToe game that consists out of five RIBs. Their structure is shown on a diagram below.
+
+<p align="center">
+<img src="https://github.com/uber/ribs/blob/assets/tutorial_assets/ios/tutorial2-composing-ribs/project-structure.png" width="580" alt="Project structure"/>
+</p>
+
+In this tutorial, we will not create the new RIBs but will modify the RIBs we already have in the project.
 
 ## Goals
 
