@@ -21,6 +21,19 @@ The main goals of this exercise are to understand the following concepts:
 - Unit testing a RIB.
 
 
+## Project structure
+
+After completing the previous tutorial, we ended up with an application consisting out of two RIBs, namely `Root` and `LoggedOut`. In this exercise, we will implement three additional RIBs, namely `LoggedIn`, `OffGame` and `TicTacToe`. By the end of this tutorial, our application will have the following RIBs hierarchy.
+
+<p align="center">
+ <img src="https://github.com/uber/ribs/blob/assets/tutorial_assets/ios/tutorial2-composing-ribs/project-structure.png" width="580" alt="Project structure"/>
+</p>
+
+Here, `LoggedIn` RIB is viewless. Its only purpose is to switch between `TicTacToe` and `OffGame` RIBs. All the other RIBs include the own view controllers and can display views on screen.
+ 
+`OffGame` RIB will allow the players to start a new game and will contain an interface with a "Start Game" button. `TicTacToe` RIB will display the game field and will allow the players to make their moves. 
+
+
 ## Communicating with a parent RIB
 
 After the user types in the player names and taps the "Login" button, he has to be forwarded to the "Start game" view. To support this, our active `LoggedOut` RIB will have to inform the `Root` RIB about the login action. After that, the root router will switch control from `LoggedOut` RIB to `LoggedIn` RIB. In its turn, the viewless `LoggedIn` RIB will load `OffGame` RIB and present its view controller on screen.
