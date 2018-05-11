@@ -58,7 +58,7 @@ We have just generated all the classes that compose the `LoggedOut` RIB.
 
 ### LoggedOut UI
 
-Below is the UI we want to build, so we'll need to modify the `LoggedOutViewController`. To save time, you can also use [our code](https://github.com/uber/ribs/blob/assets/tutorial_assets/ios/tutorial1-create-a-rib/source/source1.swift?raw=true) and add it to the LoggedInViewController implementation. 
+Below is the UI we want to build, so we'll need to modify the `LoggedOutViewController`. To save time, you can also use [our code](https://github.com/uber/ribs/blob/assets/tutorial_assets/ios/tutorial1-create-a-rib/source/source1.swift?raw=true) and add it to the LoggedOutViewController implementation. 
 
 Make sure to `import SnapKit` in the LoggedOutViewController if you're using the provided example code so that the project compiles.
 
