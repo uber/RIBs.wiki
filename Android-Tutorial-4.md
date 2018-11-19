@@ -196,7 +196,7 @@ Now that we a workflow let’s integrate it. Open up `WorkflowFactory` and add y
 
 ### Step 3: Test it out
 Now that all this wiring is done let’s test it out. You can launch the app using the example URL via adb:
-`adb shell am start -a "android.intent.action.VIEW -d rib-tutorials://launchGame?playerOne=PlayerOne\&playerTwo=PlayerTwo\&gameKey=TicTacToe"`
+`adb shell am start -a "android.intent.action.VIEW" -d "rib-tutorials://launchGame?playerOne=PlayerOne\&playerTwo=PlayerTwo\&gameKey=TicTacToe"`
 
 You should see the app launch in a logged in state.
 
