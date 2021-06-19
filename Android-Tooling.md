@@ -45,3 +45,7 @@ error: [RxJavaMissingAutodisposeErrorChecker] Always apply an Autodispose scope 
         .subscribe(new Consumer<String>() {
                   ^
 ```
+
+# RIBs Flipper Plugin For Android
+
+TODO
