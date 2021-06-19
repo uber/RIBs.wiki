@@ -17,6 +17,10 @@ RIBs can be generated with or without Presenter and View classes.
 
 ![The RIB IntelliJ Plugin](https://github.com/uber/ribs/blob/assets/tooling_assets/android-rib-plugin-1.png)
 
+## RIB Tree visualization
+
+![IJ RIB tree snapshot](https://user-images.githubusercontent.com/52428902/122262619-e0cfc200-ced5-11eb-9d16-c50fc6b31fa2.png)
+
 ## Plugin Installation Instructions
 
 In Android Studio or Intellij, open `IntelliJ IDEA > Preferences > Plugins` and select `Install Plugins From Disk`. Then install the [RIBs plugin jar](https://github.com/uber/RIBs/blob/master/android/tooling/rib-intellij-plugin/deploy/rib-intellij-plugin.jar?raw=true). After this, the plugin will appear in the `New` menu.
