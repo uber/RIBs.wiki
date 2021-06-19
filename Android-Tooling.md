@@ -48,4 +48,4 @@ error: [RxJavaMissingAutodisposeErrorChecker] Always apply an Autodispose scope 
 
 # RIBs Flipper Plugin For Android
 
-TODO
+![Flipper RIB tree snapshot](https://user-images.githubusercontent.com/52428902/121556065-d7e17b00-ca13-11eb-955d-a0dd77c3326a.png)
