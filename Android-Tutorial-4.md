@@ -267,6 +267,8 @@ Note the usage of the onStep method here - this allows you to chain steps togeth
 
 ### Step 3: Test it out
 Let’s test it again with the example link:
-`adb shell am start -a "android.intent.action.VIEW -d rib-tutorials://launchGame?playerOne=PlayerOne\&playerTwo=PlayerTwo\&gameKey=TicTacToe"`
+```bash
+adb shell am start -a "android.intent.action.VIEW -d rib-tutorials://launchGame?playerOne=PlayerOne\&playerTwo=PlayerTwo\&gameKey=TicTacToe"
+```
 
 Now, the app should launch into TicTacToe with the correct player names.
