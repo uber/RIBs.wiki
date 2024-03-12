@@ -62,7 +62,13 @@ Before we dive into coding this, I’d like to highlight the `Step` class. The `
 
 For the `RootActionableItem`, we’ll be creating a single action to check if the user is logged in, it will return a step with no return type (because future steps don’t need anything here) and the next actionable item will be the `LoggedInActionableItem`.
 
-With that being said, let’s add this new method to the `RootActionableItem`:
+Add the following method to `RootActionableItem`:
+
+```java
+public Step<Step.NoValue, LoggedInActionableItem> logIn(final UserName playerOne, final UserName playerTwo);
+```
+
+and define it in `RootInteractor`, which implements `RootActionableItem`:
 
 ```java
 @Override
