@@ -98,6 +98,7 @@ All this does is attach the logged in router, and then return it as the next act
 Now that we have a single action defined, let’s create a workflow to test it out.  In your root package, create a new class called LaunchGameWorkflow and insert this boilerplate:
 
 ```java
+package com.uber.rib.root;
 
 import android.content.Intent;
 import androidx.annotation.NonNull;
