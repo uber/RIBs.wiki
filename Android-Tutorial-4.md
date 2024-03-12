@@ -99,6 +99,11 @@ Now that we have a single action defined, let’s create a workflow to test it o
 
 ```java
 
+import android.content.Intent;
+import androidx.annotation.NonNull;
+import com.uber.rib.workflow.core.ActionableItem;
+import com.uber.rib.workflow.core.Step;
+
 public class LaunchGameWorkflow extends RootWorkflow<Step.NoValue, LaunchGameWorkflow.LaunchGameDeepLinkModel> {
 
     public LaunchGameWorkflow(@NonNull Intent deepLinkIntent) {
