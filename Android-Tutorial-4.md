@@ -206,6 +206,15 @@ protected Step<Step.NoValue, ? extends ActionableItem> getSteps(
 
 Now that we a workflow let’s integrate it. Open up `WorkflowFactory` and add your workflow to the list.
 
+```java
+...
+if (intent != null && intent.getData() != null) {
+      // TODO: return a workflow here
+      return new LaunchGameWorkflow(intent);
+}
+...
+```
+
 ### Step 3: Test it out
 Now that all this wiring is done let’s test it out. You can launch the app using the example URL via adb:
 `adb shell am start -a "android.intent.action.VIEW" -d "rib-tutorials://launchGame?playerOne=PlayerOne\&playerTwo=PlayerTwo\&gameKey=TicTacToe"`
